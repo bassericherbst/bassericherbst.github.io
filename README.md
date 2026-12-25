@@ -1,2 +1,4 @@
 # bassericherbst.github.io
-Main Page: Welcome, Directory, Portfolio Link, EZ Show
+
+
+For now: a steam link to a game I worked on
