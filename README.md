@@ -1,4 +1,2 @@
 # bassericherbst.github.io
-
-
-For now: a steam link to a game I worked on
+Until a proper portfolio is set up, please enjoy this game I was the audio lead for.
